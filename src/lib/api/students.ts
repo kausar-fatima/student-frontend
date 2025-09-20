@@ -1,7 +1,7 @@
 import axios from "axios"
 import type { Student } from "@/types/student"
 
-const API_BASE_URL = "http://localhost:5000"
+const API_BASE_URL = "https://student-backend-dhzg.onrender.com"
 
 export const studentsApi = {
   // Get all students
